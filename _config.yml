@@ -20,6 +20,9 @@ plugins:
 # Reading
 words_per_minute: 200
 
+# A copy button on every code box (built into the theme)
+enable_copy_code_button: true
+
 # Comments
 comments:
   provider: "giscus"
