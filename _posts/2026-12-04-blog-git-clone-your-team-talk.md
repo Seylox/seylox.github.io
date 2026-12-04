@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "In Which I Give a Talk About a Repo With No Code in It"
+title: "git clone your team: the agents meta repo pattern"
 date: 2026-12-04
 excerpt: "Slides, the recording, the demo repo and the references for \"git clone your team\", my talk at AI Coding Graz."
 toc: true
