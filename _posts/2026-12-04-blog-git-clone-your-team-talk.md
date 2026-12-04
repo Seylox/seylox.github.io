@@ -19,7 +19,7 @@ The demo in the middle is not live. It is cut from recorded sessions, with a mad
 
 ## The recording
 
-The evening was streamed, and the stream is [on Twitch](https://www.twitch.tv/videos/2948104698?t=1h10m0s). My talk runs from 1:10:00 to 1:39:45; the link starts at the right spot.
+The evening was streamed, and the recording is [on YouTube](https://www.youtube.com/watch?v=HsaYxsdBsgQ&t=4200s). My talk runs from 1:10:00 to 1:39:45; the link starts at the right spot. The same stream is also [on Twitch](https://www.twitch.tv/videos/2948104698?t=1h10m0s).
 
 ## The repo
 
